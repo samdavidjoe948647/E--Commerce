@@ -40,11 +40,7 @@ It simulates a shopping experience with products, cart management, orders, and a
 
 ---
 
-## 📸 Preview
-![Preview Screenshot](screenshot.png)  
-*(Add a screenshot of your app here)*
 
----
 
 ## 📜 License
 MIT License – free to use and modify.
